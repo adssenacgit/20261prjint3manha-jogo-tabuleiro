@@ -9,5 +9,6 @@ public record AmeacaRequest(
         @Size(max = 50) String tipo,
         Integer nivel,
         Integer vida,
-        String descricao
+        String descricao,
+        String imagem
 ) {}

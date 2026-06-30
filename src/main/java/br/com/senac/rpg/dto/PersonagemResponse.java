@@ -12,5 +12,6 @@ public record PersonagemResponse(
         Integer pontosMana,
         Integer pontosSonho,
         Integer sanidade,
-        String historia
+        String historia,
+        String imagem
 ) {}

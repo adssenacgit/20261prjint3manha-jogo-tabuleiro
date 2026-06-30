@@ -23,6 +23,9 @@ public class Usuario {
     @Column(name = "usuario_senha")
     private String senha;
 
+    @Column(name = "usuario_imagem")
+    private String imagem;
+
     @Column(name = "usuario_data_cadastro", insertable = false, updatable = false)
     private LocalDateTime dataCadastro;
 
@@ -41,6 +44,15 @@ public class Usuario {
     public void setEmail(String email) { this.email = email; }
     public String getSenha() { return senha; }
     public void setSenha(String senha) { this.senha = senha; }
+
+    public String getImagem() {
+        return imagem;
+    }
+
+    public void setImagem(String imagem) {
+        this.imagem = imagem;
+    }
+
     public LocalDateTime getDataCadastro() { return dataCadastro; }
     public void setDataCadastro(LocalDateTime dataCadastro) { this.dataCadastro = dataCadastro; }
 }

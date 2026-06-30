@@ -7,5 +7,6 @@ public record AmeacaResponse(
         String tipo,
         Integer nivel,
         Integer vida,
-        String descricao
+        String descricao,
+        String imagem
 ) {}

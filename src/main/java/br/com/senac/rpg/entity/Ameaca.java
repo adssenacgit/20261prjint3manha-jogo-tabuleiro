@@ -28,6 +28,9 @@ public class Ameaca {
     @Column(name = "ameaca_descricao", columnDefinition = "TEXT")
     private String descricao;
 
+    @Column(name = "ameaca_imagem", columnDefinition = "TEXT")
+    private String imagem;
+
     @PrePersist
     public void prePersist() {
         if (status == null) status = StatusRegistro.ATIVO;
@@ -47,4 +50,12 @@ public class Ameaca {
     public void setVida(Integer vida) { this.vida = vida; }
     public String getDescricao() { return descricao; }
     public void setDescricao(String descricao) { this.descricao = descricao; }
+
+    public String getImagem() {
+        return imagem;
+    }
+
+    public void setImagem(String imagem) {
+        this.imagem = imagem;
+    }
 }

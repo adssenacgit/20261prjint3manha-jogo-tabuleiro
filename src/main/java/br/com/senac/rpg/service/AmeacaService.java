@@ -65,6 +65,6 @@ public class AmeacaService {
     }
 
     private AmeacaResponse toResponse(Ameaca a) {
-        return new AmeacaResponse(a.getId(), a.getStatus(), a.getNome(), a.getTipo(), a.getNivel(), a.getVida(), a.getDescricao());
+        return new AmeacaResponse(a.getId(), a.getStatus(), a.getNome(), a.getTipo(), a.getNivel(), a.getVida(), a.getDescricao(), a.getImagem());
     }
 }

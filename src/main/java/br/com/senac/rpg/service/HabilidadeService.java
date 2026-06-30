@@ -70,6 +70,6 @@ public class HabilidadeService {
     private HabilidadeResponse toResponse(Habilidade h) {
         Integer personagemId = h.getPersonagem() == null ? null : h.getPersonagem().getId();
         String personagemNome = h.getPersonagem() == null ? null : h.getPersonagem().getNome();
-        return new HabilidadeResponse(h.getId(), h.getStatus(), personagemId, personagemNome, h.getNome(), h.getTipo(), h.getDescricao());
+        return new HabilidadeResponse(h.getId(), h.getStatus(), personagemId, personagemNome, h.getNome(), h.getTipo(), h.getDescricao(), h.getImagem());
     }
 }

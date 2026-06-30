@@ -41,6 +41,9 @@ public class Personagem {
     @Column(name = "personagem_historia", columnDefinition = "TEXT")
     private String historia;
 
+    @Column(name = "personagem_imagem", columnDefinition = "TEXT")
+    private String imagem;
+
     @PrePersist
     public void prePersist() {
         if (status == null) status = StatusRegistro.ATIVO;
@@ -68,4 +71,12 @@ public class Personagem {
     public void setSanidade(Integer sanidade) { this.sanidade = sanidade; }
     public String getHistoria() { return historia; }
     public void setHistoria(String historia) { this.historia = historia; }
+
+    public String getImagem() {
+        return imagem;
+    }
+
+    public void setImagem(String imagem) {
+        this.imagem = imagem;
+    }
 }

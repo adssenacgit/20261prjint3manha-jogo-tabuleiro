@@ -63,6 +63,6 @@ public class UsuarioService {
     }
 
     private UsuarioResponse toResponse(Usuario usuario) {
-        return new UsuarioResponse(usuario.getId(), usuario.getStatus(), usuario.getNome(), usuario.getEmail(), usuario.getDataCadastro());
+        return new UsuarioResponse(usuario.getId(), usuario.getStatus(), usuario.getNome(), usuario.getEmail(), usuario.getDataCadastro(), usuario.getImagem());
     }
 }

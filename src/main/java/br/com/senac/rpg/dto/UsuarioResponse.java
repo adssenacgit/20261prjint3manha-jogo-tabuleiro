@@ -7,5 +7,6 @@ public record UsuarioResponse(
         Integer status,
         String nome,
         String email,
-        LocalDateTime dataCadastro
+        LocalDateTime dataCadastro,
+        String imagem
 ) {}

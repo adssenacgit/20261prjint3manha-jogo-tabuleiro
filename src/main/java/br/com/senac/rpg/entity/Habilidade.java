@@ -26,6 +26,9 @@ public class Habilidade {
     @Column(name = "habilidade_descricao", columnDefinition = "TEXT")
     private String descricao;
 
+    @Column(name = "habilidade_imagem", columnDefinition = "TEXT")
+    private String imagem;
+
     @PrePersist
     public void prePersist() {
         if (status == null) status = StatusRegistro.ATIVO;
@@ -43,4 +46,12 @@ public class Habilidade {
     public void setTipo(String tipo) { this.tipo = tipo; }
     public String getDescricao() { return descricao; }
     public void setDescricao(String descricao) { this.descricao = descricao; }
+
+    public String getImagem() {
+        return imagem;
+    }
+
+    public void setImagem(String imagem) {
+        this.imagem = imagem;
+    }
 }

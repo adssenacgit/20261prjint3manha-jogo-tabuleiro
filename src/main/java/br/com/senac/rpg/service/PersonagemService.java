@@ -75,6 +75,6 @@ public class PersonagemService {
     private PersonagemResponse toResponse(Personagem p) {
         Integer usuarioId = p.getUsuario() == null ? null : p.getUsuario().getId();
         String usuarioNome = p.getUsuario() == null ? null : p.getUsuario().getNome();
-        return new PersonagemResponse(p.getId(), p.getStatus(), usuarioId, usuarioNome, p.getNome(), p.getClasse(), p.getNivel(), p.getPontosVida(), p.getPontosMana(), p.getPontosSonho(), p.getSanidade(), p.getHistoria());
+        return new PersonagemResponse(p.getId(), p.getStatus(), usuarioId, usuarioNome, p.getNome(), p.getClasse(), p.getNivel(), p.getPontosVida(), p.getPontosMana(), p.getPontosSonho(), p.getSanidade(), p.getHistoria(), p.getImagem());
     }
 }

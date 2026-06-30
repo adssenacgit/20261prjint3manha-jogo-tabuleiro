@@ -7,5 +7,6 @@ public record HabilidadeResponse(
         String personagemNome,
         String nome,
         String tipo,
-        String descricao
+        String descricao,
+        String imagem
 ) {}

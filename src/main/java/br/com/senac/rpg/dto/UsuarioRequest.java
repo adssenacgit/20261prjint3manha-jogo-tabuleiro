@@ -8,5 +8,6 @@ public record UsuarioRequest(
         Integer status,
         @NotBlank(message = "nome é obrigatório") @Size(max = 255) String nome,
         @NotBlank(message = "email é obrigatório") @Email(message = "email inválido") @Size(max = 255) String email,
-        @NotBlank(message = "senha é obrigatória") @Size(max = 255) String senha
+        @NotBlank(message = "senha é obrigatória") @Size(max = 255) String senha,
+        @Size(max = 255) String imagem
 ) {}

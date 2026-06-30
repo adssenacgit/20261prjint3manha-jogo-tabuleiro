@@ -14,5 +14,6 @@ public record PersonagemRequest(
         Integer pontosMana,
         Integer pontosSonho,
         Integer sanidade,
-        String historia
+        String historia,
+        @Size(max = 255) String imagem
 ) {}
